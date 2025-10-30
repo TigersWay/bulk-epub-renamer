@@ -1,0 +1,31 @@
+{
+  "name": "bulk-epub-renamer",
+  "description": "The easiest way to bulk rename a bunch of epub files",
+  "keywords": [
+    "cli",
+    "epub",
+    "rename"
+  ],
+  "version": "1.0.0",
+  "author": "Ben Michaud <ben@tigersway.net>",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "epub-rename": "./cli.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/yauzl-promise": "^4.0.1",
+    "@xmldom/xmldom": "^0.8.11",
+    "commander": "^14.0.2",
+    "filenamify": "^7.0.0",
+    "unused-filename": "^4.0.1",
+    "xpath": "^0.0.34",
+    "yauzl-promise": "^4.0.0"
+  }
+}
